@@ -201,6 +201,11 @@ const experienceData = [
 
 const journeyData = [
   {
+    year: "Dec 2026",
+    text: "Started working at the Philippine Statistics Authority (PSA) under Unisys a few months ago, and the experience has been good so far. My colleagues are great, and the work is systematic — just how I like it. Honestly, I didn't think I was going to land this job, but here we are, so cheers!",
+    images: []
+  },
+  {
     year: "2026",
     text: "Interned at Ollopa Corporation as a Front-End Developer for a Social Media Management System (similar to Metricool) for two months. Our team focused on optimizing the user experience and interface while ensuring the system remained responsive, functional, and aligned with client requirements. Currently, I am seeking a fulfilling role where I can apply my passion to meaningful work and continue growing professionally.",
     images: []
